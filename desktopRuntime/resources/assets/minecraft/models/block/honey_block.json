@@ -1,0 +1,11 @@
+{   "parent": "block/cube",
+    "textures": {
+        "particle": "blocks/honey_block_top",
+        "down": "blocks/honey_block_bottom",
+        "up": "blocks/honey_block_top",
+        "north": "blocks/honey_block_side",
+        "east": "blocks/honey_block_side",
+        "south": "blocks/honey_block_side",
+        "west": "blocks/honey_block_side"
+    }
+}    
